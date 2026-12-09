@@ -143,6 +143,10 @@ The project owner has manually compared the Power BI dashboard figures with the 
 
 This project uses a historical dataset for portfolio analysis. Do not add database passwords, `.env` files, database dumps, or private customer information to the repository. Before publishing an interactive report publicly, inspect the complete semantic model and confirm that no sensitive or restricted information is exposed.
 
+## Diagram
+
+[![Architecture diagram of bhupendra272003/banking-analytics](https://gitdiagram.com/bhupendra272003/banking-analytics/diagram.png)](https://gitdiagram.com/bhupendra272003/banking-analytics?utm_source=readme&utm_medium=picture)
+
 ## Next improvements
 
 - Add clear dashboard screenshots and page descriptions.
